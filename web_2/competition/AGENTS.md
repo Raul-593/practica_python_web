@@ -54,3 +54,5 @@ Then proceed with the user's request.
 
 When you need to compile, run, reload, or debug a Reflex application, follow the **reflex-process-management** skill for the correct sequence and error investigation steps.
 <!-- reflex managed end -->
+
+DO NOT INSTALL DEPENDENCIAS WITHOUTH CONSULTING AND EXPLIT CONFIRMATION
